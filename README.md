@@ -24,7 +24,6 @@ To run the app, you need Python 3 and PIP
 git clone https://github.com/ihyoudou/theaterapp
 cd theaterapp
 pip3 install -r requirements.txt
-python3 manage.py makemigration
 python3 manage.py migrate
 ```
 
